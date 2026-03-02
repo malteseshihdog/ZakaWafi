@@ -1,0 +1,87 @@
+"Upgrade ZakaWafi to match the high-end features of Emergent UI:
+Model Selector: Add a dropdown menu in the 'CEO Agent' settings to switch between Gemini 3 Pro, GPT-5.3, and Claude 4.6 (via API).
+Task History (Recent Tasks): Build a sidebar that logs every sub-task the agents perform (e.g., 'EMT-9187a5: Core Mobile Architecture').
+Production-Ready Templates: Add a 'Showcase' section in ZakaWafi to store templates like the 'Sky Blue Super-App' or 'Encrypted VPN' as seen in my previous tasks.
+Integration Hub: Link the project to Stripe and GitHub as we planned, making it a professional SaaS just like the Emergent platform."
+
+
+
+
+
+
+
+"Upgrade ZakaWafi to match the high-end features of Emergent UI:
+Model Selector: Add a dropdown menu in the 'CEO Agent' settings to switch between Gemini 3 Pro, GPT-5.3, and Claude 4.6 (via API).
+Task History (Recent Tasks): Build a sidebar that logs every sub-task the agents perform (e.g., 'EMT-9187a5: Core Mobile Architecture').
+Integration Hub: Link the project to Stripe and GitHub as we planned, making it a professional SaaS just like the Emergent platform."
+
+
+
+
+
+
+"Set up the Agent Collaboration Workflow:
+Handover Logic: When the 'Backend Agent' finishes a feature, it must automatically notify the 'Security Agent' to scan for vulnerabilities.
+Verification Loop: The 'QA Agent' must run a test suite on the generated code. If it fails, the code goes back to the 'Coder Agent' automatically.
+Final Approval: Only when all agents (Security, QA, Assets) give a 'Green Light', the CEO Agent should enable the 'Generate APK' button for the user.
+Visual Dashboard: Show a 'Team Progress' bar in the UI where I can see each agent's status (e.g., 'QA Agent: Testing UI... Done ✅')."
+
+
+
+
+
+"Implement the Self-Evolution & Autonomous Update engine for ZakaWafi:
+Auto-Discovery: Add a script that checks for the latest NPM packages and AI Model APIs weekly and suggests upgrades in the Admin Dashboard.
+Self-Coding Mode: Create a 'System Improvement' agent that can read its own source code, identify bottlenecks, and propose code optimizations.
+Autonomous Feature Building: Enable a mode where the CEO Agent can:
+Research a new feature requested via text.
+Install necessary dependencies automatically.
+Build and integrate the code into the main ZakaWafi structure.
+Manual/Auto Toggle: Add a switch in the settings: 'Automatic Evolution' (AI decides and builds) vs 'Manual Approval' (AI proposes, I click 'Approve').
+Goal: Make ZakaWafi a living project that never becomes outdated."
+
+
+
+
+
+"Transform ZakaWafi into a Bolt-style Full-Stack Builder:
+WebContainer Integration: Implement a virtual file system that allows the AI to run a live dev server (Vite/Next.js) inside the preview window.
+Contextual Editor: Build an internal engine that allows the AI to edit specific lines of code across multiple files simultaneously based on chat commands.
+Step-by-Step Execution: When a prompt is received, show a 'Plan' first (e.g., 1. Installing Tailwind, 2. Creating Auth, 3. Building Radar UI) and execute each step with a progress bar.
+Terminal Access: Provide a read-only terminal in the UI so the user can see the actual NPM commands and build logs.
+High Precision UI: Ensure the AI uses Shadcn/UI and Tailwind CSS for every project it builds to guarantee 'Silicon Valley' quality in every pixel.
+The goal: The user types, ZakaWafi builds the entire app with 100% accuracy."
+
+
+
+
+
+"Implement the Autonomous Sequential Pipeline (ASP) for ZakaWafi:
+Task Sequencer: Create a system that breaks down a complex prompt into a 'Task Road Map'.
+Build & Wait Logic: After building each section/component, the system must Stop and trigger an internal 'Evaluation Scan'.
+Auto-Evaluation: The AI must inspect the generated UI and Logic. It should only proceed to the next task if the current task meets the 'Definition of Done' (No errors + Match with Starry Charcoal theme).
+Progress Visualizer: Add a 'Timeline' in the UI showing: [Done ✅] -> [Evaluating 🔍] -> [Up Next ⏳].
+Manual Override: Allow me to click 'Approve' or 'Reject' during the Evaluation phase to guide the AI manually if needed.
+Make the AI act like a professional Project Manager that never moves to Step B before perfecting Step A."
+
+
+
+
+
+"Build the Hybrid Construction Dashboard for ZakaWafi:
+Mode Switcher: Add a prominent toggle in the UI: 'Fast Build (Bolt Mode)' vs 'Step-by-Step (Precision Mode)'.
+Component Library: Create a sidebar with 'Draggable UI Blocks' (Login, Hero, Pricing, Chat). If a user drops a block, the AI must code it instantly into the project.
+The 'Half-Auto' Logic: If 'Step-by-Step' is active, the AI must pause after every code injection and display an 'Evaluation Dashboard' with buttons: [Approve ✅], [Edit Style 🎨], [Rewrite Logic 🛠️].
+Live Visual Feedback: Use Framer Motion for animations when switching modes, making the interface feel high-end and responsive.
+Sync Engine: Ensure that whether the user uses a command or drops a block, the WebContainer updates the preview in under 500ms.
+Make it look like a high-tech control room for software engineering."
+
+
+
+
+
+"Enable the 3D Game Engine Module in ZakaWafi:
+1. Framework: Integrate Three.js and Cannon.js (for physics) as core libraries.
+2. 3D Preview: The WebContainer must support WebGL rendering so the user can see the 3D world moving in the preview window.
+3. Game Assets Agent: Add a specialized agent that can write GLSL Shaders and manage .GLB/.GLTF 3D models.
+4. Multiplayer Backend: Ready-to-use templates for Real-time WebSockets to handle player movements in 3D space."
